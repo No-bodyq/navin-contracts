@@ -1,6 +1,8 @@
 import os
 import glob
 
+import utils.transport
+import utils.session
 def fix_mocks():
     files = glob.glob('contracts/shipment/src/**/*.rs', recursive=True)
     for f in files:
